@@ -1,6 +1,6 @@
 # GrowFast for Claude Code
 
-Find B2B customers for your product from Claude Code with your own [GrowFast](https://growfast.sh) account: scan a site for ideal customers, draft first emails to named decision-makers and set up Reddit listening. Nothing is sent or posted: you do that from growfast.sh.
+Find B2B customers for your product from Claude Code with your own [GrowFast](https://growfast.sh) account: scan a site for ideal customers and draft first emails to named decision-makers. Nothing is sent: you do that from growfast.sh.
 
 ## Install
 
@@ -13,16 +13,16 @@ Then `/reload-plugins`, open `/mcp`, choose `growfast` and Authenticate (OAuth s
 
 ## What is inside
 
-- MCP server `growfast` at `https://growfast.sh/api/mcp/claude`: the directory surface of the GrowFast server. It has five tools: `scan_domain`, `draft_outreach_emails`, `list_reddit_monitors`, `set_reddit_monitor`, `list_reddit_matches`. No tool on this surface sends email or posts to Reddit.
-- Commands: `/growfast:scan <domain>`, `/growfast:reddit <domain>`.
-- Skills: `find-customers`, `listen-on-reddit`.
+- MCP server `growfast` at `https://growfast.sh/api/mcp/claude`: the directory surface of the GrowFast server. It has two tools: `scan_domain` and `draft_outreach_emails`. Neither sends email.
+- Command: `/growfast:scan <domain>`.
+- Skill: `find-customers`.
 
 ## Things to know
 
-- `scan_domain` takes about 30 seconds and saves the scan to your account.
+- `scan_domain` takes 30 to 60 seconds and saves the scan to your account.
 - `draft_outreach_emails` takes up to 10 companies and nothing is sent or saved.
-- `set_reddit_monitor` takes up to 6 keywords and replaces that product's earlier monitor settings.
-- Drafts are starting points; read them and the Reddit thread before you send or post anything. No result is promised.
+- Drafts are starting points; read them before you send anything. No result is promised.
+- Version 1.1.0 removed the Reddit command and skill: GrowFast's search for new Reddit posts is paused and the Claude server no longer has those tools.
 - Want the full server (outreach history, autopilot, replies)? Add `https://growfast.sh/api/mcp` yourself; those extra tools can send real email and are not part of this plugin.
 
 Support: support@growfast.sh. Docs: https://growfast.sh/docs. [Privacy](https://growfast.sh/legal/privacy), [terms](https://growfast.sh/legal/terms).
