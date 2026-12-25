@@ -10,12 +10,11 @@
     {
       "name": "growfast",
       "source": "./plugins/growfast",
-      "description": "Find B2B customers: scan a product site, draft emails to named decision-makers and listen on Reddit. Drafts only; nothing is sent or posted.",
+      "description": "Find B2B customers: scan a product site and draft emails to named decision-makers. Drafts only; nothing is sent.",
       "category": "productivity",
       "tags": [
         "lead-generation",
         "outreach",
-        "reddit",
         "mcp"
       ]
     }

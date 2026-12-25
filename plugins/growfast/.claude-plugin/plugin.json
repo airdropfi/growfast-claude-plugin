@@ -1,8 +1,8 @@
 {
   "name": "growfast",
   "displayName": "GrowFast",
-  "version": "1.0.0",
-  "description": "Find B2B customers from Claude Code: scan a product site, draft emails to named decision-makers and listen on Reddit. Drafts only; nothing is sent or posted.",
+  "version": "1.1.0",
+  "description": "Find B2B customers from Claude Code: scan a product site and draft emails to named decision-makers. Drafts only; nothing is sent.",
   "author": {
     "name": "GrowFast",
     "email": "support@growfast.sh",
@@ -16,7 +16,6 @@
     "b2b leads",
     "cold email",
     "ideal customer profile",
-    "reddit",
     "mcp"
   ],
   "icon": "./assets/icon.png",
